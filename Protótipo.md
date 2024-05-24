@@ -2,6 +2,7 @@
 
 - Essa é a tela que aparecerá logo quando o usuário abrir o aplicativo.
 
+
 <img src = "https://github.com/JuS0l/App_IlhaBela/assets/150742951/7e187f83-e90e-4413-9455-e3f01e45440e" width = "360px" height = "800px"/>
 
 ## Tela de Menu
