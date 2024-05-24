@@ -13,6 +13,8 @@
 - Essa é a tela principal, onde temos botões que direcionam para outras páginas contando a história da Ilha ou então apresentando alguma praia.
 No footer nós temos botões com ícones que levam para a página de Menu (ícone de casa), página de Eventos (ícone de calendário), página do Mapa (ícone de Mapa) e para a página de feedback (ícone de avaliação).
 
+- Cada ícone da BottonBar vai direcionar para uma página: A casa leva para a Tela de Menu; o calendário para a Tela de Eventos; o mapa para a Tela Mapa; e o comentário para a Tela de Feedback.
+
 - **Widgets utilizados**: Image, Text, ElevatedButton, SearchBar, DraggableScrollableSheet e IconButton.
 
 <img src = "https://github.com/JuS0l/App_IlhaBela/assets/150742951/b1584686-1790-4431-91b5-7b90a401dccf" width = "360px" height = "800px"/>             
@@ -22,6 +24,8 @@ No footer nós temos botões com ícones que levam para a página de Menu (ícon
 
 - Nessa tela é apresentado uma barra de pesquisa para procurar a praia a qual o usuário gostaria de ver se tem algum evento e fotos de alguns eventos.
 
+- Quando ele escolher a praia, vai ser direcionado para a Tela Mitsubichi.
+
 - **Widgets utilizados**: SearchBar, Text, Image e IconButton
 
 <img src = "https://github.com/JuS0l/App_IlhaBela/assets/150742951/cd6468d9-a681-4e96-a93c-bdb17f9dfa5f" width = "360px" height = "800px"/>
@@ -29,6 +33,8 @@ No footer nós temos botões com ícones que levam para a página de Menu (ícon
 ## Tela Mitsubichi
 
 - Essa tela muda de acordo com a escolha do usuário sobre a praia que ele gostaria de visualizar, nela nós temos um calendário e uma descrição de algum evento selecionado. 
+
+- Quando, no calendário, ele apertar no dia que está marcado, vai aparecer as informações sobre os eventos daquele dia.
 
 - **Widgets utilizados**: SearchBar, Text, DraggableScrollableSheet, IconButton, Conteiner e Image.
 
