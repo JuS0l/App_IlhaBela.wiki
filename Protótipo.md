@@ -2,7 +2,7 @@
 
 - Essa é a tela que aparecerá logo quando o usuário abrir o aplicativo.
 
-- No botão entrar, ele vai para a próxima página, que é a Tela de Menu
+- No botão entrar, ele vai para a próxima página, que é a Tela de Menu.
 
 - **Widgets utilizados**: Image, Text e ElevatedButton.
 
@@ -13,7 +13,7 @@
 - Essa é a tela principal, onde temos botões que direcionam para outras páginas contando a história da Ilha ou então apresentando alguma praia.
 No footer nós temos botões com ícones que levam para a página de Menu (ícone de casa), página de Eventos (ícone de calendário), página do Mapa (ícone de Mapa) e para a página de feedback (ícone de avaliação).
 
-- Cada ícone da BottonBar vai direcionar para uma página: A casa leva para a Tela de Menu; o calendário para a Tela de Eventos; o mapa para a Tela Mapa; e o comentário para a Tela de Feedback.
+- Cada ícone da BottomBar vai direcionar para uma página: A casa leva para a Tela de Menu; o calendário para a Tela de Eventos; o mapa para a Tela Mapa; e o comentário para a Tela de Feedback.
 
 - **Widgets utilizados**: Image, Text, ElevatedButton, SearchBar, DraggableScrollableSheet e IconButton.
 
