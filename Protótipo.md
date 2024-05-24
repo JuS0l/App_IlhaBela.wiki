@@ -43,7 +43,7 @@ No footer nós temos botões com ícones que levam para a página de Menu (ícon
 
 ## Tela feedback
 
-Essa tela é direcionada para um retorno dos usuários, podendo avaliar o aplicativo, deixar uma resenha e até mesmo compartilhar uma foto sua em algum momento na Ilha.
+- Essa tela é direcionada para um retorno dos usuários, podendo avaliar o aplicativo, deixar uma resenha e até mesmo compartilhar uma foto sua em algum momento na Ilha.
 
 - Widgets utilizados: Text, Image, IconButton e Conteiner.
 
