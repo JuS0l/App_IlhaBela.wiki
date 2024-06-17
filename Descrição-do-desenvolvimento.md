@@ -1,0 +1,1 @@
+Para desenvolvermos esse aplicativo, utilizamos o flutter com a linguagem dart.
