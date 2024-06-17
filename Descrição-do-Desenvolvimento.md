@@ -1,4 +1,4 @@
 Para desenvolvermos esse aplicativo, utilizamos o flutter com a linguagem dart.
 
 - Video da página de descrição das praias:
-https://github.com/JuS0l/App_IlhaBela/issues/1#issue-2358293739
+https://github.com/JuS0l/App_IlhaBela/assets/150203502/80b7d8b5-1a2f-4221-a253-ac91223f25f5
