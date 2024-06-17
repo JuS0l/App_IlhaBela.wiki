@@ -4,4 +4,4 @@ Para desenvolvermos esse aplicativo, utilizamos o flutter com a linguagem dart p
 <img src = "https://github.com/JuS0l/App_IlhaBela/assets/150203502/c803690e-16a2-432c-86df-701e306c08ce"> 
 <br><br>
 - Vídeo da página:
-https://github.com/JuS0l/App_IlhaBela/assets/150203502/80b7d8b5-1a2f-4221-a253-ac91223f25f5
+https://github.com/JuS0l/App_IlhaBela/assets/150203502/ff117efd-a382-4fd8-a2ec-848c561ec9f3
