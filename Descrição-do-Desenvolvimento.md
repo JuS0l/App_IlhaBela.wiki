@@ -4,4 +4,4 @@ Devido a problemas no repositório, os códigos atualizados do projeto estão no
 ###  Para desenvolvermos esse aplicativo, utilizamos o flutter com a linguagem dart para a programação das páginas.
 
 - Vídeo do aplicativo funcionando:
-https://github.com/JuS0l/App_IlhaBela/assets/150203502/e7b94791-905f-4b39-ad3d-7e441c9b75ec
+https://github.com/user-attachments/assets/5d61ca14-20c1-4cb6-be3a-ca3358198304
