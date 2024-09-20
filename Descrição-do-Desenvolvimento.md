@@ -1,4 +1,4 @@
-Devido a problemas no repositório, os códigos atualizados do projeto estão no seguinte repositório: https://github.com/MaluAlmeida/appIlhaBela.git
+Devido a problemas no repositório, os códigos atualizados do projeto estão no seguinte repositório: https://github.com/rafaelhorocha/AppIlhaBella
 
 
 ###  Para desenvolvermos esse aplicativo, utilizamos o flutter com a linguagem dart para a programação das páginas.
